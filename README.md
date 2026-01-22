@@ -10,12 +10,20 @@
 
 ### ✨&nbsp;  Sobre mim
 
-Sou formado em Análise e Desenvolvimento de Sistemas e participei de diversos projetos de desenvolvimento e testes, o que me proporcionou uma visão ampla do ciclo completo de software desde o planejamento e análise até a homologação e monitoramento.
+Analista de Sistemas com foco para DevOps e Cloud Computing. Atualmente, dedico meus estudos e projetos à automação de infraestrutura, gerenciamento de servidores e implementação de pipelines eficientes.
 
-Sou movido por desafios técnicos e aprendizado contínuo, explorando constantemente tecnologias e práticas voltadas à automação, observabilidade, pipelines CI/CD e cloud computing, com o objetivo de entregar soluções escaláveis, seguras e de alta qualidade.
+Meu objeitvo é dominar a cultura de entrega contínua, garantindo que o software rode em ambientes estáveis, escaláveis e seguros.
+
+Sou movido por desafios técnicos e aprendizado contínuo, explorando constantemente tecnologias e práticas voltadas à automação, observabilidade, pipelines CI/CD e cloud computing, com o objetivo de entregar soluções escaláveis, seguras e de alta qualidade. ✅
 
 
-Sempre em busca de desafios ✅
+🛠️ Tecnologias em Foco
+
+  - Servidores & Linux: Administração de sistemas (Ubuntu/CentOS/Debian), Web Servers (Nginx/Apache) e Shell Scripting.
+  - Cloud: AWS — Provisionamento e gestão de recursos.
+  - Containers: Criação e orquestração de ambientes com Docker.
+  - CI/CD & Automação: Automação de fluxos com GitHub Actions e estudos em Terraform.
+  - Monitoramento: Estudos em ferramentas de observabilidade (Grafana/Prometheus).
 
 ### Tecnologias
 
@@ -23,6 +31,8 @@ Sempre em busca de desafios ✅
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" height="40 alt="SQL logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
   <img width="12" />
@@ -35,6 +45,8 @@ Sempre em busca de desafios ✅
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mocha/mocha-plain.svg" height="40" alt="mocha logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="linux logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="40" alt="bash logo" />
 </div>
 
 <br>
