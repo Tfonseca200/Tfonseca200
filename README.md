@@ -75,4 +75,7 @@ Sou movido por desafios técnicos e aprendizado contínuo, explorando constantem
   
 :octocat: &nbsp;**Estatística GitHub**
  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Tfonseca200&show_icons=true&theme=ambient_gradient)  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Tfonseca200&hide_progress=true&theme=ambient_gradient)
+<p align="left">
+  <img height="180" alt="GitHub stats" src="https://github-stats-extended-omega-six.vercel.app/api?username=Tfonseca200&show_icons=true&include_all_commits=true&rank_icon=github&show=reviews,prs_merged&icon_color=00ff9c&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&border_color=00e5ff&border_radius=12" />
+  <img height="180" alt="Top Langs" src="https://github-stats-extended-omega-six.vercel.app/api/top-langs/?username=Tfonseca200&layout=compact&langs_count=8&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&border_color=00e5ff&border_radius=12" />
+</p>
