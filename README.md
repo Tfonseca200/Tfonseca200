@@ -1,5 +1,11 @@
 ### Olá! Meu nome é Thiago Fonseca <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%">
 
+<p align="left">
+  <a href="https://th-hub.com.br/">
+    <img alt="DevOps | Cloud | SRE" src="https://readme-typing-svg.demolab.com/?lines=DevOps+%7C+Cloud+%7C+SRE;Linux+%C2%B7+AWS+%C2%B7+Terraform+%C2%B7+Docker;CI%2FCD+%C2%B7+Traefik+%C2%B7+Cloudflare&font=Fira+Code&color=00E5FF&width=500&height=60&vCenter=true&duration=3500&pause=1000" />
+  </a>
+</p>
+
 - ⚙️ &nbsp;Atualmente, meu foco de estudos é o ecossistema de **DevOps**, **Cloud** e **SRE**, visando a automação e a construção de soluções tecnológicas.
 - 💬 &nbsp;Pergunte-me sobre tecnologia, adoro bater um papo sobre 💡
 - ⭐ &nbsp;Participo ativamente de eventos tech ✨
@@ -79,3 +85,9 @@ Sou movido por desafios técnicos e aprendizado contínuo, explorando constantem
   <img height="180" alt="GitHub stats" src="https://github-stats-extended-omega-six.vercel.app/api?username=Tfonseca200&show_icons=true&include_all_commits=true&rank_icon=github&show=reviews,prs_merged&icon_color=00ff9c&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&border_color=00e5ff&border_radius=12" />
   <img height="180" alt="Top Langs" src="https://github-stats-extended-omega-six.vercel.app/api/top-langs/?username=Tfonseca200&layout=compact&langs_count=8&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9&border_color=00e5ff&border_radius=12" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tfonseca200/Tfonseca200/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tfonseca200/Tfonseca200/output/github-snake.svg" />
+  <img alt="Contribuições (snake)" src="https://raw.githubusercontent.com/Tfonseca200/Tfonseca200/output/github-snake.svg" />
+</picture>
