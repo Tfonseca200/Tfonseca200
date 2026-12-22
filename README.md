@@ -6,15 +6,12 @@
   </a>
 </p>
 
-- ⚙️ &nbsp;Atualmente, meu foco de estudos é o ecossistema de **DevOps**, **Cloud** e **SRE**, visando a automação e a construção de soluções tecnológicas.
-- 💬 &nbsp;Pergunte-me sobre tecnologia, adoro bater um papo sobre 💡
-- ⭐ &nbsp;Participo ativamente de eventos tech ✨
-- ⚽ &nbsp;Curiosidade: Sou apaixonado por futebol e esportes.
+- ⚽ &nbsp;Curiosidade: amo jogar futebol
 - 👨🏻‍💻 &nbsp;Portfólio: [th-hub.com.br](https://th-hub.com.br/)
 
 ---
 
-### ✨&nbsp;  Sobre mim
+### Sobre mim
 
 Analista de Sistemas com foco para DevOps e Cloud Computing. Atualmente, dedico meus estudos e projetos à automação de infraestrutura, gerenciamento de servidores e implementação de pipelines eficientes.
 
@@ -23,7 +20,7 @@ Meu objetivo é dominar a cultura de entrega contínua, garantindo que o softwar
 Sou movido por desafios técnicos e aprendizado contínuo, explorando constantemente tecnologias e práticas voltadas à automação, observabilidade, pipelines CI/CD e cloud computing, com o objetivo de entregar soluções escaláveis, seguras e de alta qualidade. ✅
 
 
-🛠️ Hard Skills
+ Hard Skills
 
   - Servidores & Linux: Administração de sistemas (Ubuntu/CentOS/Debian), Web Servers (Nginx/Apache) e Shell Scripting.
   - AWS: EC2, VPC, Subnets, Security Groups, Route Table, Internet Gateway, Key Pair e AWS CLI Configure.
@@ -71,7 +68,7 @@ Sou movido por desafios técnicos e aprendizado contínuo, explorando constantem
  
 <br>
  
-📧 Contato de Email: thiagofonsecaclaudino@gmail.com
+ Contato de Email: thiagofonsecaclaudino@gmail.com
  
  
 🔗 &nbsp;**Conecte-se comigo**
